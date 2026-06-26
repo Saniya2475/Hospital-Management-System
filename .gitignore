@@ -1,0 +1,16 @@
+# PostgreSQL backups
+*.backup
+
+# Log files
+*.log
+
+# VS Code settings
+.vscode/
+
+# Python cache (if used later)
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
